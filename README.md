@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # Alansari Car Fix
 
 برنامج أندرويد من **Alansari.Tech** يصلّح مشاكل Android Auto: الصوت اللي يختفي بعد الفيديو، والتعليق، وانطفاء شاشة السيارة.
@@ -12,3 +14,5 @@
 
 ---
 alansaritech.com
+
+</div>
