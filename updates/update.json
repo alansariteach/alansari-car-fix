@@ -1,6 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://raw.githubusercontent.com/alansariteach/alansari-car-fix/main/updates/Alansari-Car-Fix-1.5.apk",
-  "sha256": "c26054e78cebaf63c1d1616e55bbf6c187c42d6c61c8513e5d768eb771bf7a9e"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/alansariteach/alansari-car-fix/main/updates/Alansari-Car-Fix-1.6.apk",
+  "sha256": "a9e5e987cc5ea832eae8aa2e434eba64440bce6b3b87a5b2d8d881ed9e99f214",
+  "notes": "إشعار مع كل تحديث جديد فيه وش الجديد، ونافذة (وش الجديد) بعد التحديث، والتحديثات توصل أسرع",
+  "notes_ar": "إشعار مع كل تحديث جديد فيه وش الجديد، ونافذة (وش الجديد) بعد التحديث، والتحديثات توصل أسرع",
+  "notes_en": "A notification with what's new for every update, a What's new window after updating, and faster updates"
 }
