@@ -1,7 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "https://raw.githubusercontent.com/alansariteach/alansari-car-fix/main/updates/Alansari-Car-Fix-1.4.apk",
-  "sha256": "3a037030887fc2e83c42d7ff933156ca174b612589c21013586610b7092678a4",
-  "notes": "يتثبت بدون حظر Google Play Protect، عربي وإنجليزي، ويناسب كل المقاسات"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "https://raw.githubusercontent.com/alansariteach/alansari-car-fix/main/updates/Alansari-Car-Fix-1.5.apk",
+  "sha256": "c26054e78cebaf63c1d1616e55bbf6c187c42d6c61c8513e5d768eb771bf7a9e"
 }
